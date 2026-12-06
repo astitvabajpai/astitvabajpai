@@ -56,7 +56,7 @@ if __name__ == "__main__":
 ## ⚡ Tech Arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,tailwind,html,css,tensorflow,mysql,mongodb,powerbi,git,github,linux,vscode&perline=8" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,tailwind,html,css,tensorflow,mysql,mongodb,git,github,linux,vscode&perline=8" alt="skills"/>
 </p>
 
 <p align="center">
@@ -74,18 +74,58 @@ if __name__ == "__main__":
 ## 🚀 Featured Projects
 
 <table align="center">
-  <tr>
-    <td><a href="https://github.com/astitvabajpai/NiyamAI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=NiyamAI&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="NiyamAI"/></a></td>
-    <td><a href="https://github.com/astitvabajpai/NeuroResearch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=NeuroResearch&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="NeuroResearch"/></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/astitvabajpai/wingman.ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=wingman.ai&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="wingman.ai"/></a></td>
-    <td><a href="https://github.com/astitvabajpai/Kestrel-Home-Warranty-Claim-Review"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=Kestrel-Home-Warranty-Claim-Review&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="Kestrel"/></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/astitvabajpai/Geospatial-File-Measurement-API-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=Geospatial-File-Measurement-API-&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="Geospatial API"/></a></td>
-    <td><a href="https://github.com/astitvabajpai/gnn-citation-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=gnn-citation-project&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="GNN Citation"/></a></td>
-  </tr>
+<tr>
+<td width="50%">
+
+**[🤖 NiyamAI](https://github.com/astitvabajpai/NiyamAI)**
+AI-powered legal assistant built with LangGraph and LLMs.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+
+</td>
+<td width="50%">
+
+**[🧠 NeuroResearch](https://github.com/astitvabajpai/NeuroResearch)**
+Research agent that searches, reads, and summarises papers.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**[✈️ wingman.ai](https://github.com/astitvabajpai/wingman.ai)**
+AI travel planning agent with multi-step tool use.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+
+</td>
+<td width="50%">
+
+**[🏠 Kestrel Warranty Claims](https://github.com/astitvabajpai/Kestrel-Home-Warranty-Claim-Review)**
+Automated review pipeline for home warranty claim documents.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**[🗺️ Geospatial Measurement API](https://github.com/astitvabajpai/Geospatial-File-Measurement-API-)**
+REST API for measuring and processing geospatial file data.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+</td>
+<td width="50%">
+
+**[🔬 GNN Citation Project](https://github.com/astitvabajpai/gnn-citation-project)**
+Graph Neural Network model for academic citation classification.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -142,22 +182,34 @@ timeline
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=astitvabajpai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff6ec7&text_color=ffffff&cache_seconds=86400" alt="stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astitvabajpai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff&cache_seconds=86400" alt="top langs"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=astitvabajpai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff6ec7&text_color=ffffff" alt="stats"/>
+  &nbsp;&nbsp;
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astitvabajpai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff&langs_count=8" alt="top langs"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=astitvabajpai&theme=tokyonight&hide_border=true&background=0f0c29&ring=ff6ec7&fire=ff6ec7&currStreakLabel=00f5ff" alt="streak"/>
 </p>
 
+<!-- Activity graph via github-profile-summary-cards (more reliable) -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=astitvabajpai&bg_color=0f0c29&color=00f5ff&line=ff6ec7&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=astitvabajpai&theme=tokyonight" width="100%" alt="activity summary"/>
 </p>
 
-## 🏆 Trophy Cabinet
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=astitvabajpai&theme=tokyonight" alt="repos per language"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=astitvabajpai&theme=tokyonight" alt="most commit language"/>
+</p>
+
+## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=astitvabajpai&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="trophies"/>
+  <img src="https://img.shields.io/badge/🦈_Pull_Shark-0f0c29?style=for-the-badge&labelColor=302b63&color=00f5ff" alt="Pull Shark"/>
+  <img src="https://img.shields.io/badge/⚡_Quickdraw-0f0c29?style=for-the-badge&labelColor=302b63&color=ff6ec7" alt="Quickdraw"/>
+  <img src="https://img.shields.io/badge/🎲_YOLO-0f0c29?style=for-the-badge&labelColor=302b63&color=ffd700" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/200%2B_Contributions-0f0c29?style=for-the-badge&labelColor=302b63&color=39ff14" alt="Contributions"/>
+  <img src="https://img.shields.io/badge/Open_Source_Since_2023-0f0c29?style=for-the-badge&labelColor=302b63&color=8a2be2" alt="Since 2023"/>
 </p>
 
 ## 🐍 Contribution Snake
