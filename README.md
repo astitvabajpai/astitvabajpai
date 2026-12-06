@@ -75,16 +75,16 @@ if __name__ == "__main__":
 
 <table align="center">
   <tr>
-    <td><a href="https://github.com/astitvabajpai/NiyamAI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=NiyamAI&theme=tokyonight&hide_border=true" alt="NiyamAI"/></a></td>
-    <td><a href="https://github.com/astitvabajpai/NeuroResearch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=NeuroResearch&theme=tokyonight&hide_border=true" alt="NeuroResearch"/></a></td>
+    <td><a href="https://github.com/astitvabajpai/NiyamAI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=NiyamAI&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="NiyamAI"/></a></td>
+    <td><a href="https://github.com/astitvabajpai/NeuroResearch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=NeuroResearch&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="NeuroResearch"/></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/astitvabajpai/wingman.ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=wingman.ai&theme=tokyonight&hide_border=true" alt="wingman.ai"/></a></td>
-    <td><a href="https://github.com/astitvabajpai/Kestrel-Home-Warranty-Claim-Review"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=Kestrel-Home-Warranty-Claim-Review&theme=tokyonight&hide_border=true" alt="Kestrel"/></a></td>
+    <td><a href="https://github.com/astitvabajpai/wingman.ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=wingman.ai&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="wingman.ai"/></a></td>
+    <td><a href="https://github.com/astitvabajpai/Kestrel-Home-Warranty-Claim-Review"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=Kestrel-Home-Warranty-Claim-Review&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="Kestrel"/></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/astitvabajpai/Geospatial-File-Measurement-API-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=Geospatial-File-Measurement-API-&theme=tokyonight&hide_border=true" alt="Geospatial API"/></a></td>
-    <td><a href="https://github.com/astitvabajpai/gnn-citation-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=gnn-citation-project&theme=tokyonight&hide_border=true" alt="GNN Citation"/></a></td>
+    <td><a href="https://github.com/astitvabajpai/Geospatial-File-Measurement-API-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=Geospatial-File-Measurement-API-&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="Geospatial API"/></a></td>
+    <td><a href="https://github.com/astitvabajpai/gnn-citation-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=astitvabajpai&repo=gnn-citation-project&theme=tokyonight&hide_border=true&show_owner=false&cache_seconds=86400" alt="GNN Citation"/></a></td>
   </tr>
 </table>
 
@@ -142,8 +142,8 @@ timeline
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=astitvabajpai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff6ec7&text_color=ffffff" alt="stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astitvabajpai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff" alt="top langs"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=astitvabajpai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff6ec7&text_color=ffffff&cache_seconds=86400" alt="stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astitvabajpai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff&cache_seconds=86400" alt="top langs"/>
 </p>
 
 <p align="center">
@@ -151,13 +151,13 @@ timeline
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=astitvabajpai&bg_color=0f0c29&color=00f5ff&line=ff6ec7&point=ffffff&area=true&area_color=302b63&hide_border=true" alt="activity graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=astitvabajpai&bg_color=0f0c29&color=00f5ff&line=ff6ec7&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%"/>
 </p>
 
 ## 🏆 Trophy Cabinet
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=astitvabajpai&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1" alt="trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=astitvabajpai&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="trophies"/>
 </p>
 
 ## 🐍 Contribution Snake
@@ -169,6 +169,8 @@ timeline
     <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/astitvabajpai/astitvabajpai/output/github-snake-dark.svg" width="100%"/>
   </picture>
 </p>
+
+> ⚙️ **Snake not showing?** Go to [Actions → Generate Snake Animation → Run workflow](https://github.com/astitvabajpai/astitvabajpai/actions/workflows/snake.yml) and trigger it once manually.
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
