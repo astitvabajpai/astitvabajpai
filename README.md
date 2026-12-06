@@ -182,24 +182,19 @@ timeline
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=astitvabajpai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff6ec7&text_color=ffffff" alt="stats"/>
-  &nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astitvabajpai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff&langs_count=8" alt="top langs"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=astitvabajpai&theme=tokyonight" alt="stats"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=astitvabajpai&theme=tokyonight" alt="top languages"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=astitvabajpai&theme=tokyonight" alt="most committed language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=astitvabajpai&theme=tokyonight" width="100%" alt="contribution timeline"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=astitvabajpai&theme=tokyonight&hide_border=true&background=0f0c29&ring=ff6ec7&fire=ff6ec7&currStreakLabel=00f5ff" alt="streak"/>
-</p>
-
-<!-- Activity graph via github-profile-summary-cards (more reliable) -->
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=astitvabajpai&theme=tokyonight" width="100%" alt="activity summary"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=astitvabajpai&theme=tokyonight" alt="repos per language"/>
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=astitvabajpai&theme=tokyonight" alt="most commit language"/>
 </p>
 
 ## 🏆 Achievements
